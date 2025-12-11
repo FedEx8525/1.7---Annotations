@@ -17,22 +17,16 @@ public class Worker {
         this.costPorHour = costPorHour;
     }
 
+
     public String getName(){
         return this.name;
     }
     public String getSurname() {
         return this.surname;
     }
+
     public double getCostPorHour() {
         return this.costPorHour;
-    }
-
-    public double calculateSalary(int workedHours) {
-        double totalSalary;
-
-        totalSalary = this.getCostPorHour() * workedHours;
-
-        return totalSalary;
     }
 
 }

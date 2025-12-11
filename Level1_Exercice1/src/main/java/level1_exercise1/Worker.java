@@ -24,9 +24,12 @@ public class Worker {
     }
 
    public double calculateSalary(int workedHours) {
-        double totalSalary;
 
-        totalSalary = this.getCostPorHour() * workedHours;
+        if(workedHours < 0) {
+           throw new IllegalArgumentException("Error: you cannot put negativ huors.");
+       }
+
+        double totalSalary = this.getCostPorHour() * workedHours;
 
         return totalSalary;
    }
